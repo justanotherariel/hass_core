@@ -1,4 +1,4 @@
-"""Support for AlarmDecoder devices."""
+"""Support for AlarmDecoder devices (check run preview)."""
 
 from collections.abc import Callable
 from dataclasses import dataclass

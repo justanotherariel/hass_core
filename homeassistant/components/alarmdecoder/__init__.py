@@ -1,4 +1,4 @@
-"""Support for AlarmDecoder devices."""
+"""Support for AlarmDecoder devices (check run preview)."""
 
 from collections.abc import Callable
 from dataclasses import dataclass
@@ -177,3 +177,4 @@ async def _update_listener(hass: HomeAssistant, entry: AlarmDecoderConfigEntry) 
     """Handle options update."""
     _LOGGER.debug("AlarmDecoder options updated: %s", entry.as_dict()["options"])
     await hass.config_entries.async_reload(entry.entry_id)
+# Bot test
